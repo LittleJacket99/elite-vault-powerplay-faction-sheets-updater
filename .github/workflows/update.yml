@@ -1,10 +1,10 @@
 name: Elite Vault Powerplay Update
 
-on:
-  workflow_dispatch:
-  schedule:
+# on:
+#  workflow_dispatch:
+#  schedule:
     # Runs daily at 17:37 UTC.
-    - cron: '37 17 * * *'
+  #  - cron: '37 17 * * *'
 
 permissions:
   contents: read
