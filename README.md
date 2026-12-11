@@ -9,7 +9,7 @@ synchronizes it with Google Sheets through a Google Apps Script web app.
 This version is optimized for a specific question: which systems controlled by
 `Expanders Corp` are occupied or contested by Edmund Mahon? It queries only the
 EXCP-controlled systems and requests the relevant powerplay fields in the same
-paginated Vault query. It does not download Mahon's complete system list.
+paginated Vault query.
 
 The updater writes two sheets:
 
